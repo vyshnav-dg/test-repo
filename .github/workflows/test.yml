@@ -1,0 +1,14 @@
+name: Test Shared Actions
+
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: vyshnav-dg/workflows/.github/actions/greet@main
+        with:
+          name: "GitHub"
+
+      - uses: vyshnav-dg/workflows/.github/actions/repo-info@main
